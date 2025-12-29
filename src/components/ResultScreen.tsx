@@ -35,14 +35,14 @@ const ResultScreen: React.FC<ResultScreenProps> = ({ score, total, onRestart, on
                 <div className={`bg-linear-to-r ${getAccentColor()} rounded-2xl p-8 mb-8 shadow-md`}>
                     <p className="text-amber-900 text-xs font-bold uppercase tracking-widest mb-3">Your Score</p>
                     <div className="mb-6">
-                        <p className="text-6xl font-bold text-white">
-                            {score}<span className="text-2xl text-amber-100 ml-2">/ {total}</span>
+                        <p className="text-6xl font-bold text-black">
+                            {score}<span className="text-2xl text-black ml-2">/ {total}</span>
                         </p>
                     </div>
                     <div className="flex items-center justify-between">
                         <p className="text-lg font-semibold text-white">{getPerformanceMessage()}</p>
-                        <div className="bg-white bg-opacity-30 backdrop-blur-sm rounded-full px-4 py-2">
-                            <p className="text-2xl font-bold text-white">{percentage}%</p>
+                        <div className="bg-yellow-200 bg-opacity-30 backdrop-blur-sm rounded-full px-4 py-2">
+                            <p className="text-2xl font-bold text-zinc-700">{percentage}%</p>
                         </div>
                     </div>
                 </div>
